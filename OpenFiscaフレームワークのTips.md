@@ -50,3 +50,6 @@ variablesのpythonファイル内でエラーが発生せず、出力された�
   - `definitions.世帯.properties` : 世帯に関する変数
   - `definitions.人物.properties` : 人物に関する変数
   - `paths` : APIのエンドポイント
+
+- テスト用APIでは日付の月と日は0埋めの2桁でなくても正しく計算されるが、web APIでは月と日は0埋めの2桁でないと正しく計算されずエラーも出ない。  
+即ち、日付は「YYYY-MM-DD」のフォーマットで入力する必要がある。
